@@ -1,0 +1,31 @@
+﻿farmer_id,farmer_name,district,state,total_land_acres,farmer_category
+F001,Arun Kumar,Coimbatore,Tamil Nadu,5.5,Small
+F002,Meena,Erode,Tamil Nadu,6.2,Small
+F003,Ravi,Dindigul,Tamil Nadu,2.6,Large
+F004,Lakshmi,Madurai,Tamil Nadu,1.7,Large
+F005,Suresh,Thanjavur,Tamil Nadu,7.2,Small
+F006,Kavitha,Tiruchirappalli,Tamil Nadu,5.1,Small
+F007,Murugan,Salem,Tamil Nadu,1.2,Small
+F008,Priya,Krishnagiri,Tamil Nadu,2.6,Large
+F009,Karthik,,Tamil Nadu,1.2,Small
+F010,Selvi,Namakkal,Tamil Nadu,6,Large
+F011,Balamurugan,Coimbatore,Tamil Nadu,4.8,Small
+F012,Divya,Erode,Tamil Nadu,4.1,Medium
+F013,Mani,Dindigul,Tamil Nadu,6.7,Small
+F014,Revathi,Madurai,Tamil Nadu,6.3,Small
+F015,Senthil,Thanjavur,Tamil Nadu,5.9,Medium
+F016,Nandhini,Tiruchirappalli,Tamil Nadu,2.9,Small
+F017,Prakash,Salem,Tamil Nadu,7.7,Medium
+F018,Jayanthi,Krishnagiri,Tamil Nadu,1.7,Medium
+F019,Gopal,Tiruppur,Tamil Nadu,1.7,Medium
+F020,Anitha,Namakkal,Tamil Nadu,5.2,Small
+F021,Vijay,Coimbatore,Tamil Nadu,6.1,Large
+F022,Malar,Erode,Tamil Nadu,1.9,Medium
+F023,Saravanan,Dindigul,Tamil Nadu,1.6,Medium
+F024,Deepa,Madurai,Tamil Nadu,6.8,Large
+F025,Rajesh,Thanjavur,Tamil Nadu,7.2,Medium
+F026,Uma,Tiruchirappalli,Tamil Nadu,5,Large
+F027,Dinesh,Salem,Tamil Nadu,1.5,Large
+F028,Kala,Krishnagiri,Tamil Nadu,2.6,Medium
+F029,Mohan,Tiruppur,Tamil Nadu,7.9,Small
+F030,Geetha,Namakkal,Tamil Nadu,7.1,Medium

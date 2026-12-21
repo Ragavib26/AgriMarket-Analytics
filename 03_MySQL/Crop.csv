@@ -1,0 +1,7 @@
+﻿crop_id,crop_name,crop_category,unit,indicative_low_price_rs_per_kg,indicative_high_price_rs_per_kg
+101,Tomato,Vegetable,kg,18,32
+102,Onion,Vegetable,kg,20,35
+103,Paddy,Cereal,kg,18,26
+104,Potato,Vegetable,kg,16,28
+105,Banana,Fruit,kg,12,24
+106,Green Chilli,Vegetable,kg,25,55
